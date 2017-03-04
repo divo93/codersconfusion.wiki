@@ -15,7 +15,7 @@ print ("Hello",)
 	PYTHON 3:		
 	Hello			
 	world
-        PYTHON 2:
+ PYTHON 2:
         Hello world
 
 	Here no modification acquired by "," as it did in python2. 
@@ -29,4 +29,4 @@ print ("Hello",)
 
 #prompt/user input
 raw_input is replaced by just input
-user = raw_input(">>") [python2] => user = input() [python3]
+        user = raw_input(">>") [python2] => user = input() [python3]
