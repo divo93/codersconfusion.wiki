@@ -26,4 +26,4 @@ Here no modification acquired by "," as it did in python2. For printing in same 
 
 #prompt/user input
 raw_input is replaced by just input -
-        user = raw_input(">>") [python2] => user = input() [python3]
+user = raw_input(">>") [python2] => user = input() [python3]
