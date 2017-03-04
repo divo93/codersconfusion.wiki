@@ -2,10 +2,8 @@ Welcome to the codersconfusion wiki!
 
 This is the first post for the brief modifications.
 Basic Modifications from python2 => 3.6
-
 #printing
 print "Hello" => print ("Hello")
-
 
 #seperator
 print ("Hello",)
@@ -16,10 +14,9 @@ print ("Hello",)
 	Hello			
 	world
  PYTHON 2:
-        Hello world
+        	Hello world
 
-	Here no modification acquired by "," as it did in python2. 
-        For printing in same line, we can use 
+Here no modification acquired by "," as it did in python2. For printing in same line, we can use 
 	print ("Hello", end = ' ')
 	print ("world")
 
@@ -28,5 +25,5 @@ print ("Hello",)
 
 
 #prompt/user input
-raw_input is replaced by just input
+raw_input is replaced by just input -
         user = raw_input(">>") [python2] => user = input() [python3]
