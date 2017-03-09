@@ -8,3 +8,5 @@ python 3.x have no xrange() it's just range now.
 	 convert into str
 
 	urllib.urlencoder [python 2] => urllib.parser.urlenode
+
+To be Cont....
