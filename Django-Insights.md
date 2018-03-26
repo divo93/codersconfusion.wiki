@@ -1,0 +1,1 @@
+1. # Django querysets use **LEFT OUTER JOIN** by default.
