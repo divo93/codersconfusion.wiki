@@ -4,7 +4,8 @@
 `ssh-keygen -o`. 
  Leave all empty, or name them accordingly.
 # Adding SSH-key to SSH-Agent 
-`eval "$(ssh-agent -s)" ssh-add ~/.ssh/id_rsa`
+`eval "$(ssh-agent -s)" 
+ ssh-add ~/.ssh/id_rsa`
 # Add SSH key to Github account 
 `Copy .pub file data. 
  Other Option to copy clipboard in Linux Based System
