@@ -14,7 +14,7 @@ Copy .pub file data. Other Option to copy clipboard in Linux Based System
  
 `xclip -sel clip < ~/.ssh/id_rsa.pub`
 
-# Go To Settings (Rightmost button near profile) => SSH and GPG Keys => Add New SSH .
+# Go To Settings(Github/Bitbucket) (Rightmost button near profile(github)) => SSH and GPG Keys => Add New SSH .
 ### Add Suitable Title and copy .pub file data(begins with ssh-sah, ssh-rsa, etc) to KEY. Add SSH Key.
 
 And Done!!
