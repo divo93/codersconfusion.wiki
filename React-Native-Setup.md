@@ -26,7 +26,7 @@ Installations
 `react-native link react-native-vector-icons`
 
 ### Usage
-`import Icon from 'react-native-vector-icons/FontAwesome';
+`import Icon from 'react-native-vector-icons/FontAwesome';`
 
-const myIcon = <Icon name="rocket" size={30} color="#900" />;`
+`<Icon name="rocket" size={30} color="#900" />;`
 
