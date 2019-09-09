@@ -33,11 +33,18 @@ Installations
 # Fonts
 
 > Download the desired fonts and add project\assets\fonts
+
 > react-native link
+
 > react-native run-android
+
 > Apply the following component in place of text
 
-`export default props => <Text {...props} style={[{fontFamily: 'Roboto'}, props.style]}>{props.children}</Text>`
+`export default props => 
+
+  <Text {...props} style={[{fontFamily: 'Roboto'}, props.style]}>{props.children}
+
+</Text>`
 
 ### Installations
 `npm install --save react-native-vector-icons`
